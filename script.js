@@ -19,5 +19,13 @@ switch (emocao) {
         break;
 }
 
+// if ternário
+2 > 1 ? console.log('e verdade') : console.log('e mentira');
 
-
+let verif = 2 > 1 ? 'e verdade' : 'e mentira';
+console.log(verif);
+if (2 > 1) {
+    console.log('e verdade');
+} else {
+    console.log('e mentira');
+}
